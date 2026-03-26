@@ -1,0 +1,83 @@
+#!/usr/bin/env node
+// agora_gen.js — gen.js互換ラッパー (agora image_gen API経由)
+//
+// 【セットアップ】
+// 環境変数 AGORA_API_KEY にagoraのAPIキーを設定してください:
+//   export AGORA_API_KEY="your_key_here"
+// または ~/.bashrc / ~/.zshrc に追記
+//
+// 【gen.jsからの移行】
+// 1. GEN_JS のパスをこのファイルに変更
+// 2. gemini_key の代わりに AGORA_API_KEY を渡す
+// 3. refsJson の形式: [{id, style, label}] — pathではなくcast idで指定
+// 使い方: node agora_gen.js <prompt> <outPath> <apiKey> [refsJson] [model] [aspect]
+// apiKey には AGORA_API_KEY を渡す（GeminiキーではなくagoraのAPIキー）
+
+const fs = require('fs');
+const http = require('http');
+
+const [,, prompt, outPath, apiKey, refsJsonArg, modelArg, aspectArg] = process.argv;
+if (!prompt || !outPath || !apiKey) {
+  console.error('usage: agora_gen.js <prompt> <outPath> <apiKey> [refsJson] [model] [aspect]');
+  process.exit(1);
+}
+
+const AGORA_HOST = 'localhost';
+const AGORA_PORT = 8810;
+const AGORA_PATH = '/api/image_gen/generate';
+
+const aspect = aspectArg || '1:1';
+const model  = modelArg  || 'gemini-2.5-flash-image';
+
+// refsJson: [{path, label}] → cast_refs: [{id, style, label}]
+// id が含まれているものだけ変換（pathのみはスキップ）
+const rawRefs = (() => {
+  try { return JSON.parse(refsJsonArg || '[]'); } catch { return []; }
+})();
+
+const castRefs = rawRefs
+  .filter(r => r.id)
+  .map(r => ({ id: r.id, style: r.style || 'normal', label: r.label || r.id }));
+
+const payload = JSON.stringify({
+  prompt,
+  cast_refs:  castRefs.length > 0 ? castRefs : undefined,
+  gen_model:  model,
+  gen_aspect: aspect,
+});
+
+console.log('agora_gen: model=%s aspect=%s cast_refs=%d', model, aspect, castRefs.length);
+
+const req = http.request({
+  hostname: AGORA_HOST,
+  port: AGORA_PORT,
+  path: AGORA_PATH,
+  method: 'POST',
+  headers: {
+    'Content-Type': 'application/json',
+    'Content-Length': Buffer.byteLength(payload),
+    'X-API-Key': apiKey,
+  },
+}, res => {
+  let data = '';
+  res.on('data', c => data += c);
+  res.on('end', () => {
+    let d;
+    try { d = JSON.parse(data); } catch { console.error('parse error:', data); process.exit(1); }
+    if (!d.ok) {
+      console.error('agora error:', JSON.stringify(d));
+      process.exit(1);
+    }
+    try {
+      fs.copyFileSync(d.path, outPath);
+      console.log('saved:', outPath);
+    } catch (e) {
+      console.error('copy failed:', e.message);
+      process.exit(1);
+    }
+  });
+});
+
+req.on('error', e => { console.error('request error:', e.message); process.exit(1); });
+req.write(payload);
+req.end();

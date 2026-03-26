@@ -1,0 +1,833 @@
+[
+    {
+        "vol": 1,
+        "topic_id": 15,
+        "date": "20260216",
+        "image": "/home/ec2-user/tools/bizeny/images/4koma/4koma_vol01_20260216.jpg",
+        "post_id": "18128563222470485",
+        "story_id": "18077430545074829",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.1",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔",
+                    "action": "抹茶色の湯呑みを両手に持ち、読者を見つめる",
+                    "dialogue": "備前焼の歴史、ご存知ですか？"
+                },
+                {
+                    "panel": 2,
+                    "expression": "少し真剣な表情で、人差し指を立てる",
+                    "action": "片手を前に出し、何かを説明しようとする",
+                    "dialogue": "金属が不足した\n戦時中のお話です…"
+                },
+                {
+                    "panel": 3,
+                    "expression": "目を大きく見開き、驚きと少し困惑した笑顔。汗マーク。",
+                    "action": "宙に浮かぶ備前焼の手榴弾（イメージ）を指差す",
+                    "dialogue": "手榴弾を、備前焼で！？\n試作されたんですって！"
+                },
+                {
+                    "panel": 4,
+                    "expression": "穏やかで優しい笑顔",
+                    "action": "再び湯呑みを持ち、ホッと安心した様子で微笑む",
+                    "dialogue": "でも実戦はなし。\n丈夫さの証ですね。\n平和が何よりです！"
+                }
+            ],
+            "caption_ja": "備前焼、実は戦時中に手榴弾の試作に使われたことがあるんです！\n丈夫さの証として驚きのエピソード。平和が何よりですね。",
+            "caption_en": "Did you know Bizen ware was once prototyped for hand grenades during wartime due to metal shortages?\nAn astonishing anecdote proving its durability. Peace is truly paramount."
+        }
+    },
+    {
+        "vol": 2,
+        "topic_id": 30,
+        "date": "20260217",
+        "image": "/home/ec2-user/tools/bizeny/images/4koma/4koma_vol02_20260217.jpg",
+        "post_id": "17961702791898615",
+        "story_id": "18141843820490570",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.2",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔。",
+                    "action": "JR赤穂線・伊部駅のホームに立ち、駅名を指さしている。",
+                    "dialogue": "伊部駅に到着です！"
+                },
+                {
+                    "panel": 2,
+                    "expression": "目を輝かせ、少し驚いたような顔。",
+                    "action": "駅を降りてすぐ、遠くに見えるたくさんの煙突を指さしている。",
+                    "dialogue": "降りたらすぐ煙突が！"
+                },
+                {
+                    "panel": 3,
+                    "expression": "キラキラした笑顔で、目を大きく見開いている。",
+                    "action": "ギャラリーや窯元がずらりと並ぶ通りを歩きながら、両側をキョロキョロ見回している。",
+                    "dialogue": "選びきれませんね！"
+                },
+                {
+                    "panel": 4,
+                    "expression": "満足そうな笑顔で、両手を軽く合わせている。",
+                    "action": "備前焼ミュージアムの看板を背に、振り返って村全体を眺めている。",
+                    "dialogue": "心ゆくまで楽しめます！"
+                }
+            ],
+            "caption_ja": "JR伊部駅を降りると、そこはもう備前焼の里！\nたくさんのギャラリーや窯元、ミュージアムで、\n備前焼の魅力を心ゆくまでお楽しみくださいね！",
+            "caption_en": "Step off the train at JR Ibe Station, and you're in the Bizen-yaki village!\nExplore the many galleries, kilns, and the museum,\nand discover the charm of Bizen-yaki to your heart's content!"
+        }
+    },
+    {
+        "vol": 3,
+        "topic_id": 14,
+        "date": "20260218",
+        "image": "/home/ec2-user/tools/bizeny/images/4koma/4koma_vol03_20260218.jpg",
+        "post_id": "18074939495454999",
+        "story_id": "18562905757039681",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.3",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔で、美しい備前焼の器を手にしている。",
+                    "action": "器を優しく指し示している。",
+                    "dialogue": "備前焼は窯の中の\n場所によって、色んな\n表情を見せるんですよ！"
+                },
+                {
+                    "panel": 2,
+                    "expression": "驚いた顔で、異なる表情の備前焼（赤っぽいものと、灰がかかってゴツゴツしたもの）を見比べている。",
+                    "action": "左右の器を交互に見て、目を丸くしている。",
+                    "dialogue": "えっ！？これ\n同じ窯から！？\nまるで別物ですね！"
+                },
+                {
+                    "panel": 3,
+                    "expression": "説明するように、穏やかな笑顔で、それぞれの特徴を持つ器を指差している。",
+                    "action": "火に近い場所、灰が降る場所、風の通り道で焼かれた器を順に指差す。",
+                    "dialogue": "火に近い場所、\n灰が降る場所、\n風の通り道で\n変わるんです。\n作家さんの\n腕の見せ所ですね！"
+                },
+                {
+                    "panel": 4,
+                    "expression": "優しい笑顔で、様々な表情の備前焼が並んだ棚を眺めている。",
+                    "action": "棚いっぱいの個性豊かな備前焼を見つめ、満足そうに頷く。",
+                    "dialogue": "窯詰めひとつで\n生まれる個性。\nどの器も\n世界でひとつ。\n素敵でしょう？"
+                }
+            ],
+            "caption_ja": "備前焼は同じ窯で焼かれても、窯の中の場所で全く違う表情を見せるんですよ！\n火に近い、灰がかかる、風が通る…作家さんの「窯詰め」の腕前が光ります✨\nひとつとして同じものがない、個性豊かな備前焼の魅力、お分かりいただけましたか？",
+            "caption_en": "Did you know that Bizen ware fired in the same kiln can show completely different expressions depending on its position?\nClose to the fire, covered in ash, or in the path of the wind... The potter's \"kiln loading\" skill shines through! ✨\nEach Bizen ware piece is unique and one-of-a-kind. Isn't that wonderful?"
+        }
+    },
+    {
+        "vol": 4,
+        "topic_id": 27,
+        "date": "20260220",
+        "image": "/home/ec2-user/tools/bizeny/images/4koma/4koma_vol04_20260220.jpg",
+        "post_id": "18080998595354691",
+        "story_id": "18112120558632348",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.4",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔で",
+                    "action": "備前焼のコップを両手で差し出す",
+                    "dialogue": "皆さま、お水は好きですか？"
+                },
+                {
+                    "panel": 2,
+                    "expression": "期待に満ちた笑顔で",
+                    "action": "コップの水を一口飲む",
+                    "dialogue": "備前焼に入れると…味がまろやかになるんです！"
+                },
+                {
+                    "panel": 3,
+                    "expression": "目を輝かせながら",
+                    "action": "人差し指を立てて説明するように",
+                    "dialogue": "秘密は…気孔と遠赤外線効果です！"
+                },
+                {
+                    "panel": 4,
+                    "expression": "満足げな笑顔で",
+                    "action": "両手でコップを持ち、優しく微笑む",
+                    "dialogue": "毎日のお水がもっと楽しくなりますね！"
+                }
+            ],
+            "caption_ja": "備前焼に入れると、いつものお水がまろやかに変身！✨\n微細な気孔と遠赤外線効果のヒミツで、毎日のお水がもっと美味しくなりますよ。\n#備前焼 #豆知識 #水がまろやか #Bizeny彰子",
+            "caption_en": "Water tastes mellower when kept in Bizen-yaki pottery! ✨\nMicroscopic pores absorb impurities, and far-infrared effects refine water molecules. Enjoy a more delightful daily drink!\n#BizenWare #JapanesePottery #Trivia #MellowWater #BizenyAkiko"
+        }
+    },
+    {
+        "vol": 5,
+        "topic_id": 5,
+        "date": "20260222",
+        "image": "/home/ec2-user/tools/bizeny/images/4koma/4koma_vol05_20260222.jpg",
+        "post_id": "18076823357523442",
+        "story_id": "18126728062559097",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.5",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔で、湯呑みを指差す",
+                    "action": "備前焼の湯呑みを指差し、少し首をかしげる",
+                    "dialogue": "今日は窯変のお話\n桟切をご存知ですか？"
+                },
+                {
+                    "panel": 2,
+                    "expression": "目を大きく見開き、驚いた顔",
+                    "action": "窯の断面図を指し、灰に埋もれる様子をジェスチャーで表現する",
+                    "dialogue": "窯の中で灰に埋もれると…\nあら不思議！"
+                },
+                {
+                    "panel": 3,
+                    "expression": "ニコニコと説明する顔",
+                    "action": "灰に埋もれた部分とそうでない部分を交互に指さし、色の変化を説明する",
+                    "dialogue": "還元炎で焼かれて\nこの景色になるんです"
+                },
+                {
+                    "panel": 4,
+                    "expression": "優しい笑顔",
+                    "action": "桟切の湯呑みを両手で包み込むように持つ",
+                    "dialogue": "土と炎の偶然が\n最高の贈り物ですね"
+                }
+            ],
+            "caption_ja": "備前焼の窯変「桟切（さんぎり）」ってご存知ですか？✨\n窯の中で灰に埋もれた部分が素敵なグラデーションに変わる、偶然の美しさなんです。\n土と炎が織りなす、唯一無二の景色をぜひお楽しみくださいね！",
+            "caption_en": "Do you know about \"Sangiri,\" a kiln variation of Bizen ware? ✨\nIt's the accidental beauty where parts buried in ash in the kiln transform into a wonderful gradation.\nPlease enjoy this unique scenery created by earth and fire!"
+        }
+    },
+    {
+        "vol": 6,
+        "topic_id": 22,
+        "date": "20260223",
+        "image": "/home/ec2-user/tools/bizeny/images/4koma/4koma_vol06_20260223.jpg",
+        "post_id": "18111824350588346",
+        "story_id": "18076147907575813",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.6",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔",
+                    "action": "備前焼の湯呑み（牡丹餅模様が薄く見えるもの）を見せながら",
+                    "dialogue": "今日のテーマは『牡丹餅』です！"
+                },
+                {
+                    "panel": 2,
+                    "expression": "少し驚いた顔、頭に「？」マーク",
+                    "action": "牡丹餅模様の湯呑みを指差しながら",
+                    "dialogue": "この丸い跡、何でしょう？"
+                },
+                {
+                    "panel": 3,
+                    "expression": "閃いたような笑顔",
+                    "action": "小さな器を大きな器の上に置くジェスチャー。背景に焼成中の窯のイメージ。",
+                    "dialogue": "焼く時、上に器を置くと…丸い跡が残るんです！まるで、牡丹餅みたいでしょ？"
+                },
+                {
+                    "panel": 4,
+                    "expression": "優しい笑顔",
+                    "action": "牡丹餅模様の器を両手で愛おしそうに眺める",
+                    "dialogue": "自然の偶然が、素敵でしょう？これが『牡丹餅』の魅力です。"
+                }
+            ],
+            "caption_ja": "備前焼の窯変「牡丹餅」についてご紹介！\n焼成中に器の上に別の器を置くと、丸い跡が残るんです。\nまるで本物の牡丹餅みたいで可愛いですよね😊",
+            "caption_en": "Introducing Bizen ware's \"Botamochi\" kiln effect!\nWhen a small piece is placed on a larger one during firing, a round mark remains.\nIt looks just like the sweet rice cake, \"Botamochi,\" isn't it cute?"
+        }
+    },
+    {
+        "vol": 7,
+        "topic_id": 28,
+        "date": "20260224",
+        "image": "/home/ec2-user/tools/bizeny/images/4koma/4koma_vol07_20260224.jpg",
+        "post_id": "18055460522433935",
+        "story_id": null,
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.7",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔",
+                    "action": "赤茶色の備前焼の湯呑みを両手で持ち、見せている。",
+                    "dialogue": "備前焼の色、不思議ですよね？"
+                },
+                {
+                    "panel": 2,
+                    "expression": "にこやか",
+                    "action": "湯呑みを持ちながら、指で土の成分を説明するようにしている。",
+                    "dialogue": "土の鉄分が、窯で赤く変化するんです。"
+                },
+                {
+                    "panel": 3,
+                    "expression": "いたずらっぽい笑顔",
+                    "action": "スッと黒っぽい備前焼の小皿を差し出す。湯呑みと並べて見せている。",
+                    "dialogue": "酸素を減らすと…黒くなるんですよ！"
+                },
+                {
+                    "panel": 4,
+                    "expression": "優しい笑顔、満足げ",
+                    "action": "赤い湯呑みと黒い小皿を両手に持ち、うっとりしている。",
+                    "dialogue": "同じ土でも、表情様々で素敵です。"
+                }
+            ],
+            "caption_ja": "備前焼の魅力の一つ、奥深い「焼き色」のヒミツ。\n同じ土から生まれる、赤と黒のコントラストは必見です。\nあなたのお気に入りの焼き色はどちらですか？",
+            "caption_en": "One of the fascinating secrets of Bizen ware: its profound firing colors.\nThe contrast between red and black, born from the same clay, is a must-see.\nWhich firing color is your favorite?"
+        }
+    },
+    {
+        "vol": 8,
+        "topic_id": 21,
+        "date": "20260225",
+        "image": "/home/ec2-user/tools/bizeny/images/4koma/4koma_vol08_20260225.jpg",
+        "post_id": "18173696614382541",
+        "story_id": "18092813795096527",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.8",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔",
+                    "action": "備前焼の土を手のひらに乗せて見せるBizeny彰子",
+                    "dialogue": "皆さん、この土…\n備前焼の材料です"
+                },
+                {
+                    "panel": 2,
+                    "expression": "少し驚いた顔、指を一本立てて説明",
+                    "action": "土の横に「寝かし中」と書かれた札と、古びたカレンダーの絵",
+                    "dialogue": "実はこれ、寝かせます\n数年〜十年も！"
+                },
+                {
+                    "panel": 3,
+                    "expression": "納得したような笑顔",
+                    "action": "寝かせた土が美味しくなったかのように、目を閉じて香りを嗅ぐ仕草",
+                    "dialogue": "土の粘りが出るんです\nまさに熟成ですね！"
+                },
+                {
+                    "panel": 4,
+                    "expression": "優しく微笑む",
+                    "action": "美しい備前焼の器を両手で丁寧に持つ",
+                    "dialogue": "長く待った分だけ\n名作が生まれます"
+                }
+            ],
+            "caption_ja": "備前焼の土は、採取してからすぐには使わないんですよ。\n数年〜十数年もの間、じっくり寝かせることで、土に粘りが出てより良い作品が生まれるんです。\n土も時間をかけると、こんなに素敵になるんですね！",
+            "caption_en": "Bizen ware clay isn't used right after collection!\nIt's aged for several to over ten years. This process enhances the clay's viscosity, resulting in higher quality works.\nEven clay cherishes time and patience!"
+        }
+    },
+    {
+        "vol": 9,
+        "topic_id": 9,
+        "date": "20260225",
+        "image": "/home/ec2-user/projects/bizeny/images/4koma/4koma_vol09_20260225.jpg",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.9",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔",
+                    "action": "備前焼の湯呑みを優しく持ち、読者を見つめています。",
+                    "dialogue": "備前焼の魅力、ご存知ですか？"
+                },
+                {
+                    "panel": 2,
+                    "expression": "自信に満ちた笑顔",
+                    "action": "持っていた湯呑みを、軽く床にコツンと置いてみせます。",
+                    "dialogue": "落としても割れにくいんです！"
+                },
+                {
+                    "panel": 3,
+                    "expression": "知識を披露する笑顔",
+                    "action": "湯呑みを持ち上げ、得意げに説明します。",
+                    "dialogue": "鎌倉時代から丈夫と評判で！"
+                },
+                {
+                    "panel": 4,
+                    "expression": "優しい笑顔",
+                    "action": "湯呑みを両手で大切そうに包み込みます。",
+                    "dialogue": "実用品として愛された証です。"
+                }
+            ],
+            "caption_ja": "備前焼のヒミツ vol.9✨\n落としても割れにくいって本当？\n鎌倉時代から「丈夫な器」として愛されてきた備前焼は、高温でじっくり焼き締めるためとっても頑丈なんです！",
+            "caption_en": "Bizen Ware Secret vol.9 ✨\nIs it true that it's hard to break even if dropped?\nLoved as a \"durable vessel\" since the Kamakura period, Bizen ware is incredibly robust due to its slow, high-temperature firing!"
+        }
+    },
+    {
+        "vol": 10,
+        "topic_id": 20,
+        "date": "20260227",
+        "image": "/home/ec2-user/projects/bizeny/images/4koma/4koma_vol10_20260227.jpg",
+        "post_id": "18117976951549145",
+        "story_id": "17936667261156778",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.10",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔、少し考え込むような表情。",
+                    "action": "小鉢に入った漬物を一口食べ、首をかしげる。",
+                    "dialogue": "あら、少し塩気が強いかしら？"
+                },
+                {
+                    "panel": 2,
+                    "expression": "閃いたような笑顔、自信ありげに。",
+                    "action": "手にした備前焼の小皿を差し出す。",
+                    "dialogue": "そんな時こそ、備前焼の出番ですわ！"
+                },
+                {
+                    "panel": 3,
+                    "expression": "驚きと喜びが混じった顔、目を輝かせて。",
+                    "action": "備前焼の器に盛った料理を一口食べ、「…んん！」と唸る。",
+                    "dialogue": "あら不思議！塩気がまろやかに！"
+                },
+                {
+                    "panel": 4,
+                    "expression": "満足そうな、優しい笑顔。",
+                    "action": "備前焼の器を両手で包み込むように持つ。",
+                    "dialogue": "遠赤外線効果で、美味しさアップです♪"
+                }
+            ],
+            "caption_ja": "備前焼の器は、お料理の塩気を和らげ、まろやかな味わいにしてくれるんです。\n遠赤外線効果で、いつものお料理がもっと美味しく！不思議な魅力ですね♪",
+            "caption_en": "Bizen ware dishes are said to mellow the saltiness of food, making it taste milder.\nThanks to the far-infrared effect, your everyday dishes become even more delicious! What a mysterious charm♪"
+        }
+    },
+    {
+        "vol": 11,
+        "topic_id": 16,
+        "date": "20260228",
+        "image": "/home/ec2-user/projects/bizeny/images/4koma/4koma_vol11_20260228.jpg",
+        "post_id": "18438163042119743",
+        "story_id": "17877828324500415",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.11",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔",
+                    "action": "こちらに優しく語りかける",
+                    "dialogue": "皆さん、日本の"
+                },
+                {
+                    "panel": 2,
+                    "expression": "キラキラした目、少し得意げ",
+                    "action": "人差し指を立てて説明する",
+                    "dialogue": "備前焼はなんと！"
+                },
+                {
+                    "panel": 3,
+                    "expression": "感動したような表情",
+                    "action": "両手を胸に当てて、うっとり",
+                    "dialogue": "日本六古窯の一つ！"
+                },
+                {
+                    "panel": 4,
+                    "expression": "優しく微笑む",
+                    "action": "備前焼の湯呑みを両手で持つ",
+                    "dialogue": "奥深き歴史を"
+                }
+            ],
+            "caption_ja": "備前焼が越前焼や瀬戸焼などと並ぶ「日本六古窯」の一つだってご存知でしたか？\nさらに2017年には日本遺産にも認定されたんですよ！\n歴史ある備前焼の魅力、ぜひ感じてみてくださいね✨",
+            "caption_en": "Did you know Bizen ware is one of the 'Six Ancient Kilns of Japan,' alongside Echizen, Seto, and others?\nIt was also designated as a Japan Heritage site in 2017!\nExperience the profound history and charm of Bizen ware✨"
+        }
+    },
+    {
+        "vol": 12,
+        "topic_id": 2,
+        "date": "20260301",
+        "image": "/home/ec2-user/workspace/projects/bizeny/images/4koma/4koma_vol12_20260301.jpg",
+        "post_id": "17850052017640417",
+        "story_id": "17870798424457987",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.12",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔で、右手の備前焼を軽く見せる。",
+                    "action": "読者の方へ問いかけるように、片手を差し出す。",
+                    "dialogue": "備前焼の長い歴史、\nご存知ですか？"
+                },
+                {
+                    "panel": 2,
+                    "expression": "少し目を丸くして、驚きを伝えるような表情。",
+                    "action": "両手を広げ、スケールの大きさを表現する。",
+                    "dialogue": "なんと平安時代から\n約千年続くんです！"
+                },
+                {
+                    "panel": 3,
+                    "expression": "誇らしげで、にこやかな笑顔。",
+                    "action": "人差し指を立てて、知識を教えるように。",
+                    "dialogue": "日本六古窯の\nひとつなんですよ！"
+                },
+                {
+                    "panel": 4,
+                    "expression": "慈しむような優しい笑顔。",
+                    "action": "備前焼を両手でそっと包み込む。",
+                    "dialogue": "千年の歴史が\n今も息づいていますね。"
+                }
+            ],
+            "caption_ja": "備前焼の歴史は、なんと約1000年！\n平安時代から続く、日本を代表する焼き物です。\n千年の時を超えて愛される魅力に触れてみませんか？",
+            "caption_en": "Did you know Bizen ware has a history of about 1000 years?\nIt's one of Japan's representative ceramics, continuing since the Heian period.\nWhy not experience the charm loved for over a millennium?"
+        }
+    },
+    {
+        "vol": 13,
+        "topic_id": 18,
+        "date": "20260302",
+        "image": "/home/ec2-user/workspace/projects/bizeny/images/4koma/4koma_vol13_20260302.jpg",
+        "post_id": "18564479344008820",
+        "story_id": "18170240440358762",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.13",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔",
+                    "action": "備前焼の茶碗をそっと持ち上げながら",
+                    "dialogue": "備前焼は一度に、数千点も焼きます！"
+                },
+                {
+                    "panel": 2,
+                    "expression": "汗をかきながら、困った笑顔",
+                    "action": "大量の備前焼が窯に入る様子を背景に、額の汗をぬぐう",
+                    "dialogue": "登り窯には、ギッシリなんです。"
+                },
+                {
+                    "panel": 3,
+                    "expression": "はっとした表情",
+                    "action": "窯から出てきた作品の一部が素晴らしい出来で、他がそうでない様子を指さす",
+                    "dialogue": "でも、良い出来はごく一部…。"
+                },
+                {
+                    "panel": 4,
+                    "expression": "優しい笑顔",
+                    "action": "美しい備前焼のぐい呑みを両手で大切に抱える",
+                    "dialogue": "神様からの、贈り物ですね！"
+                }
+            ],
+            "caption_ja": "備前焼は一度の焼成で数千点もの作品を窯に入れます。しかし、良い景色の作品はごく一部。それこそ、窯の神様からの素敵な贈り物なんです。",
+            "caption_en": "Bizen-ware kilns can fire thousands of pieces at once. However, only a small portion of them turn out beautifully. Truly, the finest pieces are a precious gift from the kiln gods!"
+        }
+    },
+    {
+        "vol": 14,
+        "topic_id": 24,
+        "date": "20260303",
+        "image": "/home/ec2-user/workspace/projects/bizeny/images/4koma/4koma_vol14_20260303.jpg",
+        "post_id": "17848219659690768",
+        "story_id": "18105555343881450",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.14",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔",
+                    "action": "真新しい備前焼の湯呑みを両手で優しく持ち、読者に向かって語りかける。",
+                    "dialogue": "皆さん、備前焼には…\nある秘密があるのを？"
+                },
+                {
+                    "panel": 2,
+                    "expression": "納得したような笑顔",
+                    "action": "新品の湯呑みと、使い込んだ色の濃い湯呑みを並べて見せ、その違いを強調する。",
+                    "dialogue": "使い込むと深い色に\n変わるんですよ！"
+                },
+                {
+                    "panel": 3,
+                    "expression": "目を輝かせ、少し照れたような笑顔",
+                    "action": "使い込んだ湯呑みをそっと撫でながら、まるで生き物に語りかけるかのように優しく見つめる。",
+                    "dialogue": "そう、まるで…\n器を「育てる」みたい！"
+                },
+                {
+                    "panel": 4,
+                    "expression": "満足げな笑顔",
+                    "action": "美しく育った湯呑みでお茶を飲み、幸せそうに目を閉じてその味を噛みしめる。",
+                    "dialogue": "愛着がわいて\n手放せなくなりますね。"
+                }
+            ],
+            "caption_ja": "備前焼の「経年変化」ってご存知ですか？\n使い込むほどに色合いや艶が深まり、まるで生き物のように育っていくんです。\nあなたも備前焼を育ててみませんか？",
+            "caption_en": "Do you know about Bizen ware's 'aging process'?\nThe more you use it, the deeper its color and luster become, as if it's growing like a living thing.\nWhy not try 'raising' your own Bizen ware?"
+        }
+    },
+    {
+        "vol": 15,
+        "topic_id": 25,
+        "date": "20260304",
+        "image": "/home/ec2-user/workspace/projects/bizeny/images/4koma/4koma_vol15_20260304.jpg",
+        "post_id": "18055432289448626",
+        "story_id": "17927618514227483",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.15",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔",
+                    "action": "備前焼のお皿を手に持ち、読者に問いかける。",
+                    "dialogue": "備前焼、焼き加減わかりますか？"
+                },
+                {
+                    "panel": 2,
+                    "expression": "驚いたような、好奇心旺盛な表情",
+                    "action": "お皿を指で軽く弾くと、「キン！」と高い音が鳴る。",
+                    "dialogue": "実は…音でわかるんですよ！"
+                },
+                {
+                    "panel": 3,
+                    "expression": "説明するように、少し得意げな表情",
+                    "action": "よく焼けた備前焼と、そうでない備前焼を並べて指差す。",
+                    "dialogue": "キンと高音は上出来！\n低い音は…焼きが甘い証拠。"
+                },
+                {
+                    "panel": 4,
+                    "expression": "優しい笑顔で、尊敬の眼差し。",
+                    "action": "職人さんが真剣な顔で備前焼を弾き、耳を傾けている様子。",
+                    "dialogue": "職人技ですね。音で焼き加減を。"
+                }
+            ],
+            "caption_ja": "備前焼の奥深い世界へようこそ！\n実は、指で弾いた音で焼き加減がわかるんです。\n「キンキン」と澄んだ音色に耳を傾けてみてくださいね！",
+            "caption_en": "Welcome to the profound world of Bizen ware!\nDid you know you can tell its firing condition by the sound it makes when flicked?\nListen closely for that clear, metallic 'kin-kin' sound!"
+        }
+    },
+    {
+        "vol": 16,
+        "topic_id": 3,
+        "date": "20260305",
+        "image": "/home/ec2-user/workspace/projects/bizeny/images/4koma/4koma_vol16_20260305.jpg",
+        "post_id": "18069809720637610",
+        "story_id": "18101039665920464",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.16",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔、親指を立てて備前焼を示す",
+                    "action": "お盆に乗せた備前焼の器を差し出す",
+                    "dialogue": "備前焼の『胡麻』、ご存知ですか？"
+                },
+                {
+                    "panel": 2,
+                    "expression": "少し身を乗り出し、説明するような笑顔",
+                    "action": "器の胡麻模様部分を指で示す",
+                    "dialogue": "薪の灰が溶けて、胡麻模様に！"
+                },
+                {
+                    "panel": 3,
+                    "expression": "目を大きく見開き、驚きと感嘆の表情",
+                    "action": "指を立てて「すごい！」と強調するポーズ",
+                    "dialogue": "同じ模様は二度とないんです！"
+                },
+                {
+                    "panel": 4,
+                    "expression": "優しく微笑み、慈しむような表情",
+                    "action": "大切そうに備前焼を両手で包み込む",
+                    "dialogue": "一期一会。大切にしたいですね。"
+                }
+            ],
+            "caption_ja": "備前焼の魅力、窯変「胡麻」をご紹介。\n薪の灰が溶けてできる、偶然の美しい模様です。\n一つとして同じものはない、一期一会の出会いですね。",
+            "caption_en": "Introducing Bizen-yaki's charm: the 'Goma' kilning effect.\nA beautiful, accidental pattern formed by melting wood ash.\nEach piece is a unique, once-in-a-lifetime encounter."
+        }
+    },
+    {
+        "vol": 17,
+        "topic_id": 6,
+        "date": "20260306",
+        "image": "/home/ec2-user/workspace/projects/bizeny/images/4koma/4koma_vol17_20260306.jpg",
+        "post_id": "18038611628770331",
+        "story_id": "18104348089874515",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.17",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔",
+                    "action": "備前焼の小皿を手に持ち、読者に語りかける",
+                    "dialogue": "皆さま、こんにちは！\\n今日は焼き方のヒミツです！"
+                },
+                {
+                    "panel": 2,
+                    "expression": "目を見開いて驚く表情",
+                    "action": "両手を広げ、期間の長さを強調するジェスチャー",
+                    "dialogue": "登り窯は一度火を入れると\\nなんと2週間も！"
+                },
+                {
+                    "panel": 3,
+                    "expression": "汗をかきながら、少し顔を赤らめる",
+                    "action": "うちわで自分を仰ぎながら、熱さを想像している",
+                    "dialogue": "松の薪で1300度にも！\\n炎のサウナみたいですね！"
+                },
+                {
+                    "panel": 4,
+                    "expression": "優しい笑顔、誇らしげな表情",
+                    "action": "完成した備前焼を両手で大切そうに抱え、うっとり眺める",
+                    "dialogue": "長い炎の時を経て…\\n土味豊かな作品に！"
+                }
+            ],
+            "caption_ja": "備前焼の登り窯は、なんと約2週間も焼き続けるんですよ！\\n松の薪で1300度にもなる炎の中、じっくりと焼き上げられるからこそ、あの深みのある土味が生まれるんですね✨",
+            "caption_en": "Did you know Bizen ware kilns fire for about two weeks? Pine wood fuels the flames, reaching 1300°C!\\nThis long, intense firing process is what gives Bizen ware its unique, rich earthy texture ✨"
+        }
+    },
+    {
+        "vol": 18,
+        "topic_id": 23,
+        "date": "20260307",
+        "image": "/home/ec2-user/workspace/projects/bizeny/images/4koma/4koma_vol18_20260307.jpg",
+        "post_id": "17935702488187750",
+        "story_id": "18558126859018149",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.18",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔、好奇心に満ちた表情",
+                    "action": "備前焼の湯呑みを手に、読者に問いかける",
+                    "dialogue": "皆さん、NFTってご存知ですか？"
+                },
+                {
+                    "panel": 2,
+                    "expression": "少し驚いたような、しかし楽しそうな表情",
+                    "action": "タブレットを掲げ、NFTのアイコンを指差す",
+                    "dialogue": "なんと！備前焼とNFTが合体です！"
+                },
+                {
+                    "panel": 3,
+                    "expression": "説明するような、知的な笑顔",
+                    "action": "湯呑みとタブレットを交互に示し、両者の結びつきを表現",
+                    "dialogue": "本物にデジタル証明です！"
+                },
+                {
+                    "panel": 4,
+                    "expression": "満面の笑顔、未来を見つめるような表情",
+                    "action": "湯呑みをそっと胸に抱きしめ、うっとりする",
+                    "dialogue": "伝統と未来の融合、素敵です！"
+                }
+            ],
+            "caption_ja": "備前焼とNFTの意外な組み合わせ！😲\n一点物の備前焼にデジタル証明がつくことで、新しい価値が生まれます✨\n伝統と革新が融合した備前焼の未来に注目ですね！",
+            "caption_en": "A surprising combination of Bizen ware and NFT! 😲\nDigital certificates for unique Bizen ware create new value ✨\nKeep an eye on the future of Bizen ware, where tradition meets innovation!"
+        }
+    },
+    {
+        "vol": 19,
+        "topic_id": 19,
+        "date": "20260308",
+        "image": "/home/ec2-user/workspace/projects/bizeny/images/4koma/4koma_vol19_20260308.jpg",
+        "post_id": "18099273310941531",
+        "story_id": "18132780484513461",
+        "scenario": {
+            "title_vol": "備前焼のヒミツ vol.19",
+            "panels": [
+                {
+                    "panel": 1,
+                    "expression": "穏やかな笑顔、指を立てて",
+                    "action": "読者へ問いかける",
+                    "dialogue": "皆さま、ご存知ですか？\n備前焼の燃料は…"
+                },
+                {
+                    "panel": 2,
+                    "expression": "豆知識を披露する笑顔",
+                    "action": "想像の松の木を指さす",
+                    "dialogue": "赤松の薪なんです！\n油分が多くて高温に！"
+                },
+                {
+                    "panel": 3,
+                    "expression": "目を見開いて驚き",
+                    "action": "山積みの薪のイラストを指さす",
+                    "dialogue": "2週間の窯焚きで…\nトラック何台分も！"
+                },
+                {
+                    "panel": 4,
+                    "expression": "優しい笑顔",
+                    "action": "完成した備前焼の湯呑みを手に持つ",
+                    "dialogue": "炎の恵みですね。\n大切に使いたいです！"
+                }
+            ],
+            "caption_ja": "「備前焼のヒミツ vol.19」\n今回は備前焼の燃料「松割木」のお話です。赤松の力強い炎が、作品に命を吹き込むんですね！\n窯元さんの大変さも伝わってきます。",
+            "caption_en": "\"Secrets of Bizen ware Vol. 19\"\nThis time, Akiko explains 'Matsuwari-ki', the pine firewood for Bizen ware. The powerful flames of red pine truly breathe life into each piece!\nIt makes us appreciate the potters' hard work even more."
+        }
+    },
+    {
+        "vol": 20,
+        "topic_id": 8,
+        "date": "20260310",
+        "title": "花が長持ちする",
+        "files": [
+            "/home/ec2-user/workspace/data/generated/gen_1773105217883.png",
+            "/home/ec2-user/workspace/data/generated/gen_1773105260400.png",
+            "/home/ec2-user/workspace/data/generated/gen_1773105294397.png"
+        ]
+    },
+    {
+        "vol": 21,
+        "topic_id": 17,
+        "date": "20260310",
+        "title": "お米が美味しく保存できる",
+        "files": [
+            "/home/ec2-user/workspace/data/generated/gen_1773115248817.png",
+            "/home/ec2-user/workspace/data/generated/gen_1773115298365.png",
+            "/home/ec2-user/workspace/data/generated/gen_1773115343644.png"
+        ]
+    },
+    {
+        "vol": 22,
+        "topic_id": 0,
+        "date": "20260310",
+        "title": "窯焚き・お疲れ様クッキー（オリジナルエピソード）",
+        "files": [
+            "/home/ec2-user/workspace/data/generated/gen_1773157972174.png",
+            "/home/ec2-user/workspace/data/generated/gen_1773158028723.png",
+            "/home/ec2-user/workspace/data/generated/gen_1773158070930.png"
+        ]
+    },
+    {
+        "vol": 23,
+        "topic_id": null,
+        "topic": "ビードロ",
+        "date": "20260314",
+        "files": {
+            "ja": "/home/ec2-user/workspace/data/generated/4koma_vol23_beedoro_ja.png",
+            "en": "/home/ec2-user/workspace/data/generated/4koma_vol23_beedoro_en.png",
+            "fr": "/home/ec2-user/workspace/data/generated/4koma_vol23_beedoro_fr.png"
+        },
+        "status": "posted",
+        "date_posted": "20260319"
+    },
+    {
+        "vol": 24,
+        "topic_id": null,
+        "topic": "土の息吹（手触り・ザラザラの表面）",
+        "date": "20260314",
+        "files": {
+            "ja": "/home/ec2-user/workspace/data/generated/4koma_vol24_tsuchi_ja.png",
+            "en": "/home/ec2-user/workspace/data/generated/4koma_vol24_tsuchi_en.png",
+            "fr": "/home/ec2-user/workspace/data/generated/4koma_vol24_tsuchi_fr.png"
+        },
+        "status": "posted",
+        "date_posted": "20260319"
+    },
+    {
+        "vol": 25,
+        "topic": "緋襷（ひだすき）",
+        "date": "20260319",
+        "files": {
+            "ja": "/home/bizeny/workspace/data/generated/4koma_vol25_hidatasuki_ja.png",
+            "en": "/home/bizeny/workspace/data/generated/4koma_vol25_hidatasuki_en.png",
+            "fr": "/home/bizeny/workspace/data/generated/4koma_vol25_hidatasuki_fr.png"
+        },
+        "status": "pending_approval"
+    },
+    {
+        "vol": 26,
+        "topic": "窯出しの瞬間",
+        "date": "20260319",
+        "files": {
+            "ja": "/home/bizeny/workspace/data/generated/4koma_vol26_kamadate_ja.png",
+            "en": "/home/bizeny/workspace/data/generated/4koma_vol26_kamadate_en.png",
+            "fr": "/home/bizeny/workspace/data/generated/4koma_vol26_kamadate_fr.png"
+        },
+        "status": "pending_approval"
+    },
+    {
+        "vol": 27,
+        "topic": "茶の湯（千利休と備前焼）",
+        "date": "20260326",
+        "files": {
+            "ja": "/home/bizeny/workspace/data/generated/4koma_vol27_chanoyu_ja.png",
+            "en": "/home/bizeny/workspace/data/generated/4koma_vol27_chanoyu_en.png",
+            "fr": "/home/bizeny/workspace/data/generated/4koma_vol27_chanoyu_fr.png"
+        },
+        "status": "pending_approval"
+    }
+]
